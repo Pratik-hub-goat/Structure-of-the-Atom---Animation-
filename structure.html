@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426">
+  <title>Structure of the Atom | Interactive Lesson</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon">⚛</div>
+        <div>
+          <h1>ATOM<span>LAB</span></h1>
+          <p>CLASS 9 • SCIENCE</p>
+        </div>
+      </div>
+      <div class="lesson-tag">INTERACTIVE LESSON</div>
+    </header>
+
+    <section class="intro">
+      <div class="eyebrow">CHAPTER 04 · CHEMISTRY</div>
+      <h2>Structure of the <span>Atom</span></h2>
+      <p>Explore the invisible world inside an atom.</p>
+    </section>
+
+    <section class="lesson-card">
+      <div class="slide-top">
+        <div>
+          <span id="sceneNumber">SCENE 01 / 09</span>
+          <h3 id="sceneTitle">The world inside matter</h3>
+        </div>
+        <div class="live-indicator"><i></i> LESSON</div>
+      </div>
+
+      <div class="visual-stage" id="visualStage">
+        <div class="visual-placeholder">⚛</div>
+      </div>
+
+      <div class="caption-area">
+        <div class="caption-label">NARRATION</div>
+        <p id="caption">Welcome to Atom Lab. Let's explore the structure of an atom.</p>
+        <div class="word-track" id="wordTrack"></div>
+      </div>
+
+      <div class="progress-area">
+        <div class="progress-label">
+          <span id="progressText">0% completed</span>
+          <span id="sceneTime">Ready</span>
+        </div>
+        <div class="progress-bar">
+          <div id="progressFill"></div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="prevBtn" class="control secondary">← Previous</button>
+        <button id="playBtn" class="control primary">▶ Start lesson</button>
+        <button id="nextBtn" class="control secondary">Next →</button>
+      </div>
+
+      <div class="secondary-controls">
+        <button id="replayBtn">↻ Replay scene</button>
+        <button id="voiceBtn">🎙 Choose voice</button>
+        <button id="muteBtn">🔊 Voice on</button>
+      </div>
+
+      <div class="voice-panel" id="voicePanel">
+        <label for="voiceSelect">Narrator voice</label>
+        <select id="voiceSelect">
+          <option value="">Loading voices...</option>
+        </select>
+        <p>Choose an English voice available on your device.</p>
+      </div>
+    </section>
+
+    <section class="chapter-map">
+      <div class="map-heading">
+        <h3>Learning journey</h3>
+        <span>9 TOPICS</span>
+      </div>
+      <div class="scene-list" id="sceneList"></div>
+    </section>
+
+    <footer>
+      <p>TEAM EXTRAORDINARY STUDY GROUP</p>
+      <span>LEARN • VISUALISE • UNDERSTAND</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
